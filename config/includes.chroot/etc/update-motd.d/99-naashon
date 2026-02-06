@@ -1,0 +1,2 @@
+#!/bin/sh
+echo "=== NaashonOS === Built for Naashon — $(date) ==="
